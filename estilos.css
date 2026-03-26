@@ -1,0 +1,27 @@
+body{ 
+    background-image: url(descarga.jpg);
+    background-size: 100%;
+    background-color: rgb(51, 51, 51);
+    background-image: linear-gradient(rgb(67, 86, 98), rgb(rgb(0, 255, 85)))
+    
+}
+h1{
+    color: #f5f3f3;
+}
+div{
+    background-color: rgba(53, 52, 52, 0.418);
+    padding: 100 px;
+    border: 5px solid #e6dddd;
+    
+
+}
+h2{
+    color: #faf8f8;
+}
+p{
+    color: #fdfcfc;
+}
+ul{
+    color: #fcfcfc;
+}
+ol{color: #faf8f8;}
